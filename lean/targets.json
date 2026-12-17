@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011135-C6C4-MaximumTwoAdicValuationOfFactorialSumsStartingAtTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "35389b7ba57644360219e56dd24e6fba529a9358097fa9fba86973b1ad22f302",
+      "source": {
+        "revision": "ecce8c7058ef84b16bf83e2921f44e3e71eb159a",
+        "path": "README.md",
+        "sha256": "e36d4f7ff2c0566e9ff0c192578e9c34f25080cfcc635005327db804cd0fb344",
+        "authors": [
+          "Shen Lin"
+        ],
+        "locator": "Erdős and Graham (1980), printed p. 79, the sentence beginning “In fact, Lin [Lin (76)] showed”. Kitamura, S404_lean4web_2_2.lean, lines 515–516 and 532–540, gives both bounds.",
+        "prior_credit": "Shen Lin obtained the exact maximum in a 1976 Bell Laboratories memorandum, as reported by Erdős and Graham. Kenta Kitamura independently supplied a witness and a finite exhaustive proof."
+      },
+      "reading": {
+        "en": {
+          "statement": "The maximum of $v_2\\!\\left(\\sum_{n\\in S} n!\\right)$ over all finite sets $S$ of integers with minimum $2$ is $254$. Equivalently, some such sum is divisible by $2^{254}$, and every such sum fails to be divisible by $2^{255}$.",
+          "title": "Lin’s exact two-adic valuation bound for factorial sums starting at the factorial of two",
+          "value": "The formal target records both attainability and the universal upper bound for the first even starting index."
+        },
+        "zh": {
+          "statement": "在最小元素为 $2$ 的所有有限整数集合 $S$ 中，$v_2\\!\\left(\\sum_{n\\in S} n!\\right)$ 的最大值为 $254$。等价地，存在一个这样的和能被 $2^{254}$ 整除，而且所有这样的和均不能被 $2^{255}$ 整除。",
+          "title": "林慎关于从 2 的阶乘开始的互异阶乘和的最大 2 进赋值",
+          "value": "该形式化目标同时刻画首个偶数起点的可达性和对所有合法阶乘和成立的上界。"
+        }
+      }
+    }
+  }
 }
